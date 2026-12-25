@@ -1,0 +1,1 @@
+{"openapi":"3.1.0","info":{"title":"Agent-Ready Local Services","version":"1.0.0"},"paths":{"/services.json":{"get":{"summary":"List agent-readable local services","responses":{"200":{"description":"Services JSON"}}}}}}

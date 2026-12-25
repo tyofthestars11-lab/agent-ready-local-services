@@ -1,0 +1,1 @@
+{"name":"Agent-Ready Local Services","version":"1.0.0","creator":"Tyree Jones","capabilities":["discover_local_services","compare_services","request_human_approval","contact_after_approval","evidence_receipt"],"endpoints":{"services":"services.json","openapi":"openapi.json"},"permission_first":true}
